@@ -1,0 +1,95 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.converter{
+  background-color: blueviolet;
+  padding:10px;
+  text-align: center;
+}
+
+.converter input[type=text]{
+  width:80%;
+  height: 40px;
+  padding-left: 10 px;
+  padding-right: 100 px;
+}
+
+.converterButton {
+  width:80%;
+  height: 40px;
+  padding: 10px 32px;
+  margin-right: 10px;
+  margin: 20px;
+  color: #fff; 
+  background-color: #651596; 
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.converter h1{
+  color: aliceblue;
+  padding: 20px;
+}
+
+.charge h2{
+  color: rgb(2, 255, 78);
+  padding: 20px;
+}
+
+.charge p{
+  color: rgb(2, 255, 78);
+  padding: 20px;
+}
+
+.result{
+  color: rgb(2, 255, 78);
+  padding: 20px;
+}
+
+.dadosTempo {
+
+  border: 1px solid #ddd; 
+  border-Radius: 10px; 
+  padding: 20px; 
+  max-Width: 400px; 
+  margin: 20px auto; 
+  box-Shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+
+.dadosTempo h2 {
+  color: aliceblue;
+  text-Transform: capitalize;
+  
+}
+
+.image {
+  display: flex; 
+  align-Items: center; 
+  justify-content: center;
+  text-Transform: capitalize;
+}
+
+.image p {
+  color: aliceblue;
+  text-Transform: capitalize;
+}
+
+.description {
+  text-Transform: capitalize; 
+  font-Size: 1.2em;
+  color: aliceblue;
+}
+
+.description2 {
+  text-Transform: capitalize; 
+  font-Size: 1.2em;
+  color: aliceblue;
+}
+
+
