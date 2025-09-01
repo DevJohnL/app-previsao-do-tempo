@@ -87,7 +87,7 @@ function Converter() {
         
         {error && <p style={{ color: 'red' }}><strong>Erro:</strong> {error}</p>}
         
-        {/* Renderiza o card do tempo apenas se 'dadosDoTempo' tiver informações */}
+
         {dadosDoTempo && !loading && (
           <div className='dadosTempo'>
             <h2>{dadosDoTempo.name}, {dadosDoTempo.sys.country}</h2>
